@@ -1,0 +1,36 @@
+# Arithmetic Operators
+a = 34
+b = 4
+c = a + b
+print(c)
+
+# Assignment Operators
+a = 4-2 # Assign 4-2 in a
+print(a)
+b = 6
+b += 3
+print(b)
+
+# Comparision Operators
+d = 5<4
+print(d)
+f = 7!=6
+print(f)
+
+# Logical Operators
+
+e = True or False
+
+# Truth table of 'or'
+print("True or False is", True or False)
+print("True or True is", True or True)
+print("False or True is", False or True)
+print("False or Fasle is", False or False)
+
+# Truth table of 'and'
+print("True and True is", True and True)
+print("True and False is", True and False)
+print("False and True is", False and True)
+print("False and Fasle is", False and False)
+
+print(not(True))
